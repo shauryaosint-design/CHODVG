@@ -1,0 +1,14 @@
+# ─────────────────────────────────────────────────────────────
+# SMS Bomber v6.0 — Python 3.10+ (3.11 recommended)
+# Install:  python -m pip install -r requirements.txt
+# ─────────────────────────────────────────────────────────────
+
+# Telegram framework (pulls in magic-filter, pydantic, certifi
+# and the rest of its own tree automatically)
+aiogram>=3.13,<3.20
+
+# Async HTTP client used for all Firebase reads/writes
+aiohttp>=3.9.5,<3.11
+
+# Optional — only if you move BOT_TOKEN/OWNER_ID out of the source
+# python-dotenv>=1.0
